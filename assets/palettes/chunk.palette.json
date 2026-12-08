@@ -1,0 +1,16 @@
+{
+  "format": "clementina-palette",
+  "version": 1,
+  "id": "palette:chunk",
+  "name": "Chunk",
+  "colors": [
+    0,
+    4559,
+    23966,
+    65535,
+    44831,
+    11225,
+    0,
+    0
+  ]
+}

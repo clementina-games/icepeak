@@ -1,0 +1,97 @@
+{
+  "format": "clementina-sound",
+  "version": 2,
+  "id": "sound:break",
+  "name": "break",
+  "attack": 0,
+  "decay": 0,
+  "sustain": 15,
+  "release": 1,
+  "pan": 0,
+  "frames": [
+    {
+      "freq": 1500,
+      "volume": 200,
+      "pulse": 64,
+      "wave": 128,
+      "gate": true
+    },
+    {
+      "freq": 1406,
+      "volume": 186,
+      "pulse": 64,
+      "wave": 128,
+      "gate": true
+    },
+    {
+      "freq": 1312,
+      "volume": 172,
+      "pulse": 64,
+      "wave": 128,
+      "gate": true
+    },
+    {
+      "freq": 1219,
+      "volume": 158,
+      "pulse": 64,
+      "wave": 128,
+      "gate": true
+    },
+    {
+      "freq": 1125,
+      "volume": 144,
+      "pulse": 64,
+      "wave": 128,
+      "gate": true
+    },
+    {
+      "freq": 1031,
+      "volume": 130,
+      "pulse": 64,
+      "wave": 128,
+      "gate": true
+    },
+    {
+      "freq": 938,
+      "volume": 116,
+      "pulse": 64,
+      "wave": 128,
+      "gate": true
+    },
+    {
+      "freq": 844,
+      "volume": 102,
+      "pulse": 64,
+      "wave": 128,
+      "gate": true
+    },
+    {
+      "freq": 750,
+      "volume": 88,
+      "pulse": 64,
+      "wave": 128,
+      "gate": true
+    },
+    {
+      "freq": 656,
+      "volume": 74,
+      "pulse": 64,
+      "wave": 128,
+      "gate": true
+    },
+    {
+      "freq": 562,
+      "volume": 60,
+      "pulse": 64,
+      "wave": 128,
+      "gate": true
+    },
+    {
+      "freq": 469,
+      "volume": 46,
+      "pulse": 64,
+      "wave": 128,
+      "gate": true
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "format": "clementina-stamp",
+  "version": 1,
+  "id": "stamp:hole",
+  "name": "hole",
+  "width": 1,
+  "height": 1,
+  "tilesetId": "tileset:mountain",
+  "altTilesetId": "tileset:mountain",
+  "cells": [
+    {
+      "tile": 0,
+      "paletteBank": 1,
+      "flipX": false,
+      "flipY": false,
+      "priority": false,
+      "chrAlt": false
+    }
+  ]
+}

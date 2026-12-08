@@ -1,0 +1,24 @@
+{
+  "format": "clementina-palette-config",
+  "version": 1,
+  "id": "palette-config:main",
+  "name": "Main",
+  "banks": [
+    "palette:ui",
+    "palette:sky",
+    "palette:ice",
+    "palette:rock",
+    "palette:flag",
+    "palette:hud",
+    "palette:steel",
+    null,
+    "palette:hero",
+    "palette:marmot",
+    "palette:bird",
+    "palette:item",
+    "palette:chunk",
+    null,
+    null,
+    null
+  ]
+}

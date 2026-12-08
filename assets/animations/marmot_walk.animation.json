@@ -1,0 +1,16 @@
+{
+  "format": "clementina-animation",
+  "version": 1,
+  "id": "animation:marmot_walk",
+  "name": "marmot_walk",
+  "frames": [
+    {
+      "shapeId": "shape:marmot_1",
+      "ticks": 9
+    },
+    {
+      "shapeId": "shape:marmot_2",
+      "ticks": 9
+    }
+  ]
+}

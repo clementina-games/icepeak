@@ -1,0 +1,22 @@
+{
+  "format": "clementina-shape",
+  "version": 1,
+  "id": "shape:chunk",
+  "name": "chunk",
+  "tilesetId": "tileset:sprites",
+  "sprites": [
+    {
+      "tile": 98,
+      "x": -4,
+      "y": -8,
+      "paletteBank": 12,
+      "flipX": false,
+      "flipY": false
+    }
+  ],
+  "canvasPixelWidth": 32,
+  "canvasPixelHeight": 32,
+  "originAnchor": "bottom-center",
+  "originX": 16,
+  "originY": 32
+}

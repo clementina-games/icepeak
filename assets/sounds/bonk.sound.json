@@ -1,0 +1,48 @@
+{
+  "format": "clementina-sound",
+  "version": 2,
+  "id": "sound:bonk",
+  "name": "bonk",
+  "attack": 0,
+  "decay": 0,
+  "sustain": 15,
+  "release": 1,
+  "pan": 0,
+  "frames": [
+    {
+      "freq": 9000,
+      "volume": 200,
+      "pulse": 64,
+      "wave": 32,
+      "gate": true
+    },
+    {
+      "freq": 12000,
+      "volume": 180,
+      "pulse": 64,
+      "wave": 32,
+      "gate": true
+    },
+    {
+      "freq": 6000,
+      "volume": 150,
+      "pulse": 64,
+      "wave": 32,
+      "gate": true
+    },
+    {
+      "freq": 4000,
+      "volume": 110,
+      "pulse": 64,
+      "wave": 32,
+      "gate": true
+    },
+    {
+      "freq": 3000,
+      "volume": 60,
+      "pulse": 64,
+      "wave": 32,
+      "gate": true
+    }
+  ]
+}

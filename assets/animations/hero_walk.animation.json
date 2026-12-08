@@ -1,0 +1,16 @@
+{
+  "format": "clementina-animation",
+  "version": 1,
+  "id": "animation:hero_walk",
+  "name": "hero_walk",
+  "frames": [
+    {
+      "shapeId": "shape:hero_walk",
+      "ticks": 7
+    },
+    {
+      "shapeId": "shape:hero_stand",
+      "ticks": 7
+    }
+  ]
+}

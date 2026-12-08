@@ -1,0 +1,16 @@
+{
+  "format": "clementina-palette",
+  "version": 1,
+  "id": "palette:ui",
+  "name": "Ui",
+  "colors": [
+    0,
+    8588,
+    21400,
+    38236,
+    50846,
+    57151,
+    61375,
+    65535
+  ]
+}

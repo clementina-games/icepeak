@@ -1,0 +1,55 @@
+{
+  "format": "clementina-shape",
+  "version": 1,
+  "id": "shape:item",
+  "name": "item",
+  "tilesetId": "tileset:sprites",
+  "sprites": [
+    {
+      "tile": 96,
+      "x": -8,
+      "y": -16,
+      "paletteBank": 11,
+      "flipX": false,
+      "flipY": false
+    },
+    {
+      "tile": 97,
+      "x": 0,
+      "y": -16,
+      "paletteBank": 11,
+      "flipX": false,
+      "flipY": false
+    },
+    {
+      "tile": 112,
+      "x": -8,
+      "y": -8,
+      "paletteBank": 11,
+      "flipX": false,
+      "flipY": false
+    },
+    {
+      "tile": 113,
+      "x": 0,
+      "y": -8,
+      "paletteBank": 11,
+      "flipX": false,
+      "flipY": false
+    }
+  ],
+  "hitboxes": [
+    {
+      "x": -6,
+      "y": -14,
+      "width": 12,
+      "height": 14,
+      "type": "goal"
+    }
+  ],
+  "canvasPixelWidth": 32,
+  "canvasPixelHeight": 32,
+  "originAnchor": "bottom-center",
+  "originX": 16,
+  "originY": 32
+}

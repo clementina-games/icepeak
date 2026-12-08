@@ -1,0 +1,72 @@
+{
+  "format": "clementina-song",
+  "version": 1,
+  "id": "song:miss",
+  "name": "miss",
+  "bpm": 96,
+  "stepsPerBeat": 4,
+  "beatsPerBar": 4,
+  "length": 16,
+  "voices": [
+    {
+      "pan": 0,
+      "notes": [
+        {
+          "step": 0,
+          "length": 2,
+          "pitch": 71,
+          "instrumentId": "instrument:flute"
+        },
+        {
+          "step": 2,
+          "length": 2,
+          "pitch": 70,
+          "instrumentId": "instrument:flute"
+        },
+        {
+          "step": 4,
+          "length": 2,
+          "pitch": 69,
+          "instrumentId": "instrument:flute"
+        },
+        {
+          "step": 6,
+          "length": 10,
+          "pitch": 68,
+          "instrumentId": "instrument:flute"
+        }
+      ]
+    },
+    {
+      "pan": 0,
+      "notes": [
+        {
+          "step": 0,
+          "length": 4,
+          "pitch": 47,
+          "instrumentId": "instrument:bass"
+        },
+        {
+          "step": 4,
+          "length": 4,
+          "pitch": 46,
+          "instrumentId": "instrument:bass"
+        },
+        {
+          "step": 8,
+          "length": 8,
+          "pitch": 45,
+          "instrumentId": "instrument:bass"
+        }
+      ]
+    },
+    {
+      "pan": 0,
+      "notes": []
+    },
+    {
+      "pan": 0,
+      "notes": []
+    }
+  ]
+}

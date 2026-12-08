@@ -1,0 +1,16 @@
+{
+  "format": "clementina-palette",
+  "version": 1,
+  "id": "palette:ice",
+  "name": "Ice",
+  "colors": [
+    2182,
+    4559,
+    11225,
+    23966,
+    44831,
+    65535,
+    2346,
+    32351
+  ]
+}

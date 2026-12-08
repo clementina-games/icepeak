@@ -1,0 +1,17 @@
+{
+  "format": "clementina-animation",
+  "version": 1,
+  "id": "animation:item_glow",
+  "name": "item_glow",
+  "frames": [
+    {
+      "shapeId": "shape:item",
+      "ticks": 20
+    },
+    {
+      "shapeId": "shape:item",
+      "ticks": 20,
+      "dy": -2
+    }
+  ]
+}

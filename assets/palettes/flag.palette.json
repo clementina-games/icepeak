@@ -1,0 +1,16 @@
+{
+  "format": "clementina-palette",
+  "version": 1,
+  "id": "palette:flag",
+  "name": "Flag",
+  "colors": [
+    2182,
+    8452,
+    9081,
+    65126,
+    42261,
+    63390,
+    33026,
+    65362
+  ]
+}

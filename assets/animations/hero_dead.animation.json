@@ -1,0 +1,17 @@
+{
+  "format": "clementina-animation",
+  "version": 1,
+  "id": "animation:hero_dead",
+  "name": "hero_dead",
+  "frames": [
+    {
+      "shapeId": "shape:hero_dead",
+      "ticks": 8
+    },
+    {
+      "shapeId": "shape:hero_dead",
+      "ticks": 8,
+      "flipX": true
+    }
+  ]
+}

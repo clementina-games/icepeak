@@ -1,0 +1,46 @@
+{
+  "format": "clementina-shape",
+  "version": 1,
+  "id": "shape:hero_dead",
+  "name": "hero_dead",
+  "tilesetId": "tileset:sprites",
+  "sprites": [
+    {
+      "tile": 12,
+      "x": -8,
+      "y": -16,
+      "paletteBank": 8,
+      "flipX": false,
+      "flipY": false
+    },
+    {
+      "tile": 13,
+      "x": 0,
+      "y": -16,
+      "paletteBank": 8,
+      "flipX": false,
+      "flipY": false
+    },
+    {
+      "tile": 28,
+      "x": -8,
+      "y": -8,
+      "paletteBank": 8,
+      "flipX": false,
+      "flipY": false
+    },
+    {
+      "tile": 29,
+      "x": 0,
+      "y": -8,
+      "paletteBank": 8,
+      "flipX": false,
+      "flipY": false
+    }
+  ],
+  "canvasPixelWidth": 32,
+  "canvasPixelHeight": 32,
+  "originAnchor": "bottom-center",
+  "originX": 16,
+  "originY": 32
+}

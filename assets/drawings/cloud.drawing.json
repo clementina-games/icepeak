@@ -1,0 +1,30 @@
+{
+  "format": "clementina-studio-drawing",
+  "version": 1,
+  "id": "drawing-cloud",
+  "name": "cloud",
+  "width": 16,
+  "height": 8,
+  "gridX": 0,
+  "gridY": 0,
+  "tileset": "tileset:mountain",
+  "frames": [
+    {
+      "name": "cloud",
+      "rows": [
+        "000000000e0e0e0e000000000e0e0e00",
+        "00000e0e0f0f0f0f0e0e000e0f0f0f0e",
+        "000e0f0f0f0f0f0f0f0f0e0f0f0f0f0f",
+        "0e0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f",
+        "0e0f0f0f0f0f0f0f0f0f0f0f0f0f0f0e",
+        "000e0e0f0f0f0f0f0f0f0f0f0f0e0e00",
+        "0000000e0e0e0e0e0e0e0e0e0e000000",
+        "00000000000000000000000000000000"
+      ],
+      "tiles": [
+        "0,0:80",
+        "8,0:81"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "format": "clementina-animation",
+  "version": 1,
+  "id": "animation:hero_jump",
+  "name": "hero_jump",
+  "frames": [
+    {
+      "shapeId": "shape:hero_jump",
+      "ticks": 60
+    }
+  ]
+}

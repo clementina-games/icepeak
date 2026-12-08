@@ -1,0 +1,29 @@
+{
+  "format": "clementina-studio-drawing",
+  "version": 1,
+  "id": "drawing-ice-chunk",
+  "name": "ice-chunk",
+  "width": 8,
+  "height": 8,
+  "gridX": 0,
+  "gridY": 0,
+  "tileset": "tileset:sprites",
+  "frames": [
+    {
+      "name": "chunk",
+      "rows": [
+        "0000616161610000",
+        "0061626462626100",
+        "6162646363626261",
+        "6162636262626261",
+        "6162626262626261",
+        "0061626262626100",
+        "0000616161610000",
+        "0000000000000000"
+      ],
+      "tiles": [
+        "0,0:98"
+      ]
+    }
+  ]
+}

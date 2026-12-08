@@ -1,0 +1,28 @@
+{
+  "format": "clementina-stamp",
+  "version": 1,
+  "id": "stamp:cloud",
+  "name": "cloud",
+  "width": 2,
+  "height": 1,
+  "tilesetId": "tileset:mountain",
+  "altTilesetId": "tileset:mountain",
+  "cells": [
+    {
+      "tile": 80,
+      "paletteBank": 1,
+      "flipX": false,
+      "flipY": false,
+      "priority": false,
+      "chrAlt": false
+    },
+    {
+      "tile": 81,
+      "paletteBank": 1,
+      "flipX": false,
+      "flipY": false,
+      "priority": false,
+      "chrAlt": false
+    }
+  ]
+}

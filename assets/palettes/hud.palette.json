@@ -1,0 +1,16 @@
+{
+  "format": "clementina-palette",
+  "version": 1,
+  "id": "palette:hud",
+  "name": "Hud",
+  "colors": [
+    0,
+    16704,
+    33536,
+    50306,
+    62980,
+    65292,
+    65428,
+    65535
+  ]
+}

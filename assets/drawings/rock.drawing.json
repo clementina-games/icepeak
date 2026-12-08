@@ -1,0 +1,47 @@
+{
+  "format": "clementina-studio-drawing",
+  "version": 1,
+  "id": "drawing-rock",
+  "name": "rock",
+  "width": 8,
+  "height": 24,
+  "gridX": 0,
+  "gridY": 0,
+  "tileset": "tileset:mountain",
+  "frames": [
+    {
+      "name": "rock",
+      "rows": [
+        "1d1d1d1d1d1d1d1d",
+        "1e1e1d1d1e1e1d1e",
+        "1b1e1e1e1b1b1e1e",
+        "1a19191b1b19191a",
+        "1a191c1b1b1c191a",
+        "1f1b1b1c1c1b1b1f",
+        "1a1b1b1f1f1b1b1a",
+        "1b1a1a1a1a1a1a1b",
+        "1a1b1b1a1a1b1b1a",
+        "1b1a1a1f1f1a1a1b",
+        "1b1f1a19191a1f1b",
+        "1a1a191b1b191a1a",
+        "1a191c1b1b1c191a",
+        "1f1b1b1c1c1b1b1f",
+        "1a1b1b1f1f1b1b1a",
+        "1b1a1a1a1a1a1a1b",
+        "1d1d1d1d1d1d1d1d",
+        "1d1d1e1d1d1d1e1d",
+        "1e1e1e1e1e1e1e1e",
+        "1b1e1e1b1b1e1e1b",
+        "1b1b1a1a1b1b1a1a",
+        "1a1a1f1f1f1a1a1a",
+        "1a1f1a1a1a1a1f1a",
+        "1a1a1a1a1a1a1a1a"
+      ],
+      "tiles": [
+        "0,0:33",
+        "0,8:32",
+        "0,16:34"
+      ]
+    }
+  ]
+}

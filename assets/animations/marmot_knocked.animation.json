@@ -1,0 +1,20 @@
+{
+  "format": "clementina-animation",
+  "version": 1,
+  "id": "animation:marmot_knocked",
+  "name": "marmot_knocked",
+  "frames": [
+    {
+      "shapeId": "shape:marmot_1",
+      "ticks": 5,
+      "flipY": true,
+      "dy": -12
+    },
+    {
+      "shapeId": "shape:marmot_2",
+      "ticks": 5,
+      "flipY": true,
+      "dy": -12
+    }
+  ]
+}

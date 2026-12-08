@@ -1,0 +1,17 @@
+{
+  "format": "clementina-animation",
+  "version": 1,
+  "id": "animation:chunk_fall",
+  "name": "chunk_fall",
+  "frames": [
+    {
+      "shapeId": "shape:chunk",
+      "ticks": 6
+    },
+    {
+      "shapeId": "shape:chunk",
+      "ticks": 6,
+      "flipX": true
+    }
+  ]
+}

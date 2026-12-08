@@ -1,0 +1,16 @@
+{
+  "format": "clementina-palette",
+  "version": 1,
+  "id": "palette:item",
+  "name": "Item",
+  "colors": [
+    0,
+    4227,
+    63421,
+    52856,
+    62982,
+    15559,
+    9029,
+    65535
+  ]
+}

@@ -1,0 +1,83 @@
+{
+  "format": "clementina-sound",
+  "version": 2,
+  "id": "sound:jump",
+  "name": "jump",
+  "attack": 0,
+  "decay": 0,
+  "sustain": 15,
+  "release": 1,
+  "pan": 0,
+  "frames": [
+    {
+      "freq": 6000,
+      "volume": 160,
+      "pulse": 64,
+      "wave": 64,
+      "gate": true
+    },
+    {
+      "freq": 7800,
+      "volume": 148,
+      "pulse": 64,
+      "wave": 64,
+      "gate": true
+    },
+    {
+      "freq": 9600,
+      "volume": 136,
+      "pulse": 64,
+      "wave": 64,
+      "gate": true
+    },
+    {
+      "freq": 11400,
+      "volume": 124,
+      "pulse": 64,
+      "wave": 64,
+      "gate": true
+    },
+    {
+      "freq": 13200,
+      "volume": 112,
+      "pulse": 64,
+      "wave": 64,
+      "gate": true
+    },
+    {
+      "freq": 15000,
+      "volume": 100,
+      "pulse": 64,
+      "wave": 64,
+      "gate": true
+    },
+    {
+      "freq": 16800,
+      "volume": 88,
+      "pulse": 64,
+      "wave": 64,
+      "gate": true
+    },
+    {
+      "freq": 18600,
+      "volume": 76,
+      "pulse": 64,
+      "wave": 64,
+      "gate": true
+    },
+    {
+      "freq": 20400,
+      "volume": 64,
+      "pulse": 64,
+      "wave": 64,
+      "gate": true
+    },
+    {
+      "freq": 22200,
+      "volume": 52,
+      "pulse": 64,
+      "wave": 64,
+      "gate": true
+    }
+  ]
+}

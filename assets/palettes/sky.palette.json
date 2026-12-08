@@ -1,0 +1,16 @@
+{
+  "format": "clementina-palette",
+  "version": 1,
+  "id": "palette:sky",
+  "name": "Sky",
+  "colors": [
+    2182,
+    65535,
+    10605,
+    14898,
+    23383,
+    33947,
+    48702,
+    61311
+  ]
+}

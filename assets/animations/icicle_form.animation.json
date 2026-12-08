@@ -1,0 +1,24 @@
+{
+  "format": "clementina-animation",
+  "version": 1,
+  "id": "animation:drawn-4425d0de-ce12-4611-9b10-1eb0892cff7b-icicle_form",
+  "name": "icicle_form",
+  "frames": [
+    {
+      "shapeId": "shape:drawn-4425d0de-ce12-4611-9b10-1eb0892cff7b-1",
+      "ticks": 50
+    },
+    {
+      "shapeId": "shape:drawn-4425d0de-ce12-4611-9b10-1eb0892cff7b-2",
+      "ticks": 50
+    },
+    {
+      "shapeId": "shape:drawn-4425d0de-ce12-4611-9b10-1eb0892cff7b-3",
+      "ticks": 50
+    },
+    {
+      "shapeId": "shape:drawn-4425d0de-ce12-4611-9b10-1eb0892cff7b-4",
+      "ticks": 30
+    }
+  ]
+}

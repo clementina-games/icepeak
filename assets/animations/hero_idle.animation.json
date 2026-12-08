@@ -1,0 +1,16 @@
+{
+  "format": "clementina-animation",
+  "version": 1,
+  "id": "animation:hero_idle",
+  "name": "hero_idle",
+  "frames": [
+    {
+      "shapeId": "shape:hero_stand",
+      "ticks": 150
+    },
+    {
+      "shapeId": "shape:hero_blink",
+      "ticks": 6
+    }
+  ]
+}

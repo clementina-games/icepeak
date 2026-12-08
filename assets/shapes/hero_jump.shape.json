@@ -1,0 +1,62 @@
+{
+  "format": "clementina-shape",
+  "version": 1,
+  "id": "shape:hero_jump",
+  "name": "hero_jump",
+  "tilesetId": "tileset:sprites",
+  "sprites": [
+    {
+      "tile": 6,
+      "x": -8,
+      "y": -16,
+      "paletteBank": 8,
+      "flipX": false,
+      "flipY": false
+    },
+    {
+      "tile": 7,
+      "x": 0,
+      "y": -16,
+      "paletteBank": 8,
+      "flipX": false,
+      "flipY": false
+    },
+    {
+      "tile": 22,
+      "x": -8,
+      "y": -8,
+      "paletteBank": 8,
+      "flipX": false,
+      "flipY": false
+    },
+    {
+      "tile": 23,
+      "x": 0,
+      "y": -8,
+      "paletteBank": 8,
+      "flipX": false,
+      "flipY": false
+    }
+  ],
+  "hitboxes": [
+    {
+      "x": -5,
+      "y": -14,
+      "width": 10,
+      "height": 14,
+      "type": "body"
+    },
+    {
+      "x": 2,
+      "y": -18,
+      "width": 10,
+      "height": 8,
+      "type": "hammer"
+    }
+  ],
+  "canvasPixelWidth": 32,
+  "canvasPixelHeight": 32,
+  "originAnchor": "bottom-center",
+  "originX": 16,
+  "originY": 32
+}

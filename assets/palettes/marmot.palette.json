@@ -1,0 +1,16 @@
+{
+  "format": "clementina-palette",
+  "version": 1,
+  "id": "palette:marmot",
+  "name": "Marmot",
+  "colors": [
+    0,
+    4227,
+    35525,
+    48137,
+    61076,
+    10434,
+    22979,
+    65535
+  ]
+}

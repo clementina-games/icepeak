@@ -1,0 +1,16 @@
+{
+  "format": "clementina-animation",
+  "version": 1,
+  "id": "animation:hero_swing",
+  "name": "hero_swing",
+  "frames": [
+    {
+      "shapeId": "shape:hero_swing1",
+      "ticks": 6
+    },
+    {
+      "shapeId": "shape:hero_swing2",
+      "ticks": 12
+    }
+  ]
+}

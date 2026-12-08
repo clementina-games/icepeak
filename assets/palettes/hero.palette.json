@@ -1,0 +1,16 @@
+{
+  "format": "clementina-palette",
+  "version": 1,
+  "id": "palette:hero",
+  "name": "Hero",
+  "colors": [
+    0,
+    4227,
+    51715,
+    62473,
+    62865,
+    11370,
+    31300,
+    46487
+  ]
+}

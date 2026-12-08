@@ -1,0 +1,39 @@
+{
+  "format": "clementina-shape",
+  "version": 1,
+  "id": "shape:bird_1",
+  "name": "bird_1",
+  "tilesetId": "tileset:sprites",
+  "sprites": [
+    {
+      "tile": 64,
+      "x": -8,
+      "y": -8,
+      "paletteBank": 10,
+      "flipX": false,
+      "flipY": false
+    },
+    {
+      "tile": 65,
+      "x": 0,
+      "y": -8,
+      "paletteBank": 10,
+      "flipX": false,
+      "flipY": false
+    }
+  ],
+  "hitboxes": [
+    {
+      "x": -7,
+      "y": -7,
+      "width": 14,
+      "height": 7,
+      "type": "enemy"
+    }
+  ],
+  "canvasPixelWidth": 32,
+  "canvasPixelHeight": 32,
+  "originAnchor": "bottom-center",
+  "originX": 16,
+  "originY": 32
+}

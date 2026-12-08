@@ -1,0 +1,16 @@
+{
+  "format": "clementina-animation",
+  "version": 1,
+  "id": "animation:bird_fly",
+  "name": "bird_fly",
+  "frames": [
+    {
+      "shapeId": "shape:bird_1",
+      "ticks": 8
+    },
+    {
+      "shapeId": "shape:bird_2",
+      "ticks": 8
+    }
+  ]
+}

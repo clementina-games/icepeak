@@ -1,0 +1,18 @@
+{
+  "format": "clementina-animation",
+  "version": 1,
+  "id": "animation:animation_1",
+  "name": "animation_1",
+  "frames": [
+    {
+      "shapeId": "shape:item",
+      "ticks": 6,
+      "dx": -23,
+      "dy": 15
+    },
+    {
+      "shapeId": "shape:bird_1",
+      "ticks": 6
+    }
+  ]
+}

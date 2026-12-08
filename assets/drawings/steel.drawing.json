@@ -1,0 +1,29 @@
+{
+  "format": "clementina-studio-drawing",
+  "version": 1,
+  "id": "drawing-steel",
+  "name": "steel",
+  "width": 8,
+  "height": 8,
+  "gridX": 0,
+  "gridY": 0,
+  "tileset": "tileset:mountain",
+  "frames": [
+    {
+      "name": "steel",
+      "rows": [
+        "3635353535353531",
+        "3536343434343332",
+        "3534333333333332",
+        "3534333333333332",
+        "3534333333333332",
+        "3534333333333332",
+        "3536333333333632",
+        "3132323232323231"
+      ],
+      "tiles": [
+        "0,0:17"
+      ]
+    }
+  ]
+}

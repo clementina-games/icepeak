@@ -1,0 +1,62 @@
+{
+  "format": "clementina-sound",
+  "version": 2,
+  "id": "sound:item",
+  "name": "item",
+  "attack": 0,
+  "decay": 0,
+  "sustain": 15,
+  "release": 1,
+  "pan": 0,
+  "frames": [
+    {
+      "freq": 16000,
+      "volume": 160,
+      "pulse": 64,
+      "wave": 64,
+      "gate": true
+    },
+    {
+      "freq": 20000,
+      "volume": 160,
+      "pulse": 64,
+      "wave": 64,
+      "gate": true
+    },
+    {
+      "freq": 24000,
+      "volume": 160,
+      "pulse": 64,
+      "wave": 64,
+      "gate": true
+    },
+    {
+      "freq": 32000,
+      "volume": 150,
+      "pulse": 64,
+      "wave": 64,
+      "gate": true
+    },
+    {
+      "freq": 24000,
+      "volume": 120,
+      "pulse": 64,
+      "wave": 64,
+      "gate": true
+    },
+    {
+      "freq": 32000,
+      "volume": 100,
+      "pulse": 64,
+      "wave": 64,
+      "gate": true
+    },
+    {
+      "freq": 40000,
+      "volume": 70,
+      "pulse": 64,
+      "wave": 64,
+      "gate": true
+    }
+  ]
+}

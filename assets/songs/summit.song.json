@@ -1,0 +1,96 @@
+{
+  "format": "clementina-song",
+  "version": 1,
+  "id": "song:summit",
+  "name": "summit",
+  "bpm": 120,
+  "stepsPerBeat": 4,
+  "beatsPerBar": 4,
+  "length": 32,
+  "voices": [
+    {
+      "pan": -16,
+      "notes": [
+        {
+          "step": 0,
+          "length": 2,
+          "pitch": 72,
+          "instrumentId": "instrument:flute"
+        },
+        {
+          "step": 2,
+          "length": 2,
+          "pitch": 76,
+          "instrumentId": "instrument:flute"
+        },
+        {
+          "step": 4,
+          "length": 2,
+          "pitch": 79,
+          "instrumentId": "instrument:flute"
+        },
+        {
+          "step": 6,
+          "length": 6,
+          "pitch": 84,
+          "instrumentId": "instrument:flute"
+        },
+        {
+          "step": 12,
+          "length": 2,
+          "pitch": 79,
+          "instrumentId": "instrument:flute"
+        },
+        {
+          "step": 14,
+          "length": 2,
+          "pitch": 84,
+          "instrumentId": "instrument:flute"
+        },
+        {
+          "step": 16,
+          "length": 16,
+          "pitch": 88,
+          "instrumentId": "instrument:flute"
+        }
+      ]
+    },
+    {
+      "pan": 16,
+      "notes": [
+        {
+          "step": 0,
+          "length": 4,
+          "pitch": 48,
+          "instrumentId": "instrument:bass"
+        },
+        {
+          "step": 4,
+          "length": 4,
+          "pitch": 55,
+          "instrumentId": "instrument:bass"
+        },
+        {
+          "step": 8,
+          "length": 8,
+          "pitch": 60,
+          "instrumentId": "instrument:bass"
+        },
+        {
+          "step": 16,
+          "length": 16,
+          "pitch": 48,
+          "instrumentId": "instrument:bass"
+        }
+      ]
+    },
+    {
+      "pan": 0,
+      "notes": []
+    },
+    {
+      "pan": 0,
+      "notes": []
+    }
+  ]
+}

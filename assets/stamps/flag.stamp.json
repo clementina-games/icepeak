@@ -1,0 +1,44 @@
+{
+  "format": "clementina-stamp",
+  "version": 1,
+  "id": "stamp:flag",
+  "name": "flag",
+  "width": 2,
+  "height": 2,
+  "tilesetId": "tileset:mountain",
+  "altTilesetId": "tileset:mountain",
+  "cells": [
+    {
+      "tile": 48,
+      "paletteBank": 4,
+      "flipX": false,
+      "flipY": false,
+      "priority": false,
+      "chrAlt": false
+    },
+    {
+      "tile": 49,
+      "paletteBank": 4,
+      "flipX": false,
+      "flipY": false,
+      "priority": false,
+      "chrAlt": false
+    },
+    {
+      "tile": 64,
+      "paletteBank": 4,
+      "flipX": false,
+      "flipY": false,
+      "priority": false,
+      "chrAlt": false
+    },
+    {
+      "tile": 65,
+      "paletteBank": 4,
+      "flipX": false,
+      "flipY": false,
+      "priority": false,
+      "chrAlt": false
+    }
+  ]
+}

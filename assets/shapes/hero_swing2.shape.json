@@ -1,0 +1,62 @@
+{
+  "format": "clementina-shape",
+  "version": 1,
+  "id": "shape:hero_swing2",
+  "name": "hero_swing2",
+  "tilesetId": "tileset:sprites",
+  "sprites": [
+    {
+      "tile": 10,
+      "x": -8,
+      "y": -16,
+      "paletteBank": 8,
+      "flipX": false,
+      "flipY": false
+    },
+    {
+      "tile": 11,
+      "x": 0,
+      "y": -16,
+      "paletteBank": 8,
+      "flipX": false,
+      "flipY": false
+    },
+    {
+      "tile": 26,
+      "x": -8,
+      "y": -8,
+      "paletteBank": 8,
+      "flipX": false,
+      "flipY": false
+    },
+    {
+      "tile": 27,
+      "x": 0,
+      "y": -8,
+      "paletteBank": 8,
+      "flipX": false,
+      "flipY": false
+    }
+  ],
+  "hitboxes": [
+    {
+      "x": -5,
+      "y": -14,
+      "width": 10,
+      "height": 14,
+      "type": "body"
+    },
+    {
+      "x": 4,
+      "y": -10,
+      "width": 12,
+      "height": 8,
+      "type": "hammer"
+    }
+  ],
+  "canvasPixelWidth": 32,
+  "canvasPixelHeight": 32,
+  "originAnchor": "bottom-center",
+  "originX": 16,
+  "originY": 32
+}

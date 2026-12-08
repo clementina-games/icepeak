@@ -1,0 +1,39 @@
+{
+  "format": "clementina-shape",
+  "version": 1,
+  "id": "shape:drawn-4425d0de-ce12-4611-9b10-1eb0892cff7b-4",
+  "name": "icicle_4",
+  "tilesetId": "tileset:sprites",
+  "sprites": [
+    {
+      "tile": 36,
+      "x": -4,
+      "y": 0,
+      "paletteBank": 12,
+      "flipX": false,
+      "flipY": false
+    },
+    {
+      "tile": 37,
+      "x": -4,
+      "y": 8,
+      "paletteBank": 12,
+      "flipX": false,
+      "flipY": false
+    }
+  ],
+  "hitboxes": [
+    {
+      "x": -3,
+      "y": 0,
+      "width": 6,
+      "height": 12,
+      "type": "enemy"
+    }
+  ],
+  "canvasPixelWidth": 8,
+  "canvasPixelHeight": 16,
+  "originAnchor": "custom",
+  "originX": 4,
+  "originY": 0
+}

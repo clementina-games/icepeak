@@ -1,0 +1,16 @@
+{
+  "format": "clementina-palette",
+  "version": 1,
+  "id": "palette:rock",
+  "name": "Rock",
+  "colors": [
+    2182,
+    10434,
+    22980,
+    35526,
+    48138,
+    63455,
+    52925,
+    14626
+  ]
+}

@@ -1,0 +1,46 @@
+{
+  "format": "clementina-shape",
+  "version": 1,
+  "id": "c120ed82-fa88-404b-9184-67fc641a01ab",
+  "name": "flag_3",
+  "tilesetId": "tileset:sprites",
+  "sprites": [
+    {
+      "tile": 9,
+      "x": 0,
+      "y": 0,
+      "paletteBank": 4,
+      "flipX": false,
+      "flipY": false
+    },
+    {
+      "tile": 12,
+      "x": 8,
+      "y": 8,
+      "paletteBank": 4,
+      "flipX": false,
+      "flipY": false
+    },
+    {
+      "tile": 10,
+      "x": 8,
+      "y": 0,
+      "paletteBank": 4,
+      "flipX": false,
+      "flipY": false
+    },
+    {
+      "tile": 11,
+      "x": 0,
+      "y": 8,
+      "paletteBank": 4,
+      "flipX": false,
+      "flipY": false
+    }
+  ],
+  "canvasPixelWidth": 16,
+  "canvasPixelHeight": 16,
+  "originAnchor": "top-left",
+  "originX": 0,
+  "originY": 0
+}

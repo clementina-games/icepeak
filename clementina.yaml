@@ -1,0 +1,129 @@
+format: clementina-project
+version: 1
+name: ICE PEAK
+target:
+  machine: clementina-6502
+assets:
+  palettes:
+    - assets/palettes/ui.palette.json
+    - assets/palettes/sky.palette.json
+    - assets/palettes/ice.palette.json
+    - assets/palettes/rock.palette.json
+    - assets/palettes/flag.palette.json
+    - assets/palettes/hud.palette.json
+    - assets/palettes/steel.palette.json
+    - assets/palettes/hero.palette.json
+    - assets/palettes/marmot.palette.json
+    - assets/palettes/bird.palette.json
+    - assets/palettes/item.palette.json
+    - assets/palettes/chunk.palette.json
+  paletteConfigs:
+    - assets/palette-configs/main.palette-config.json
+  tilesets:
+    - assets/tilesets/mountain.tileset.json
+    - assets/tilesets/sprites.tileset.json
+    - assets/tilesets/ui.tileset.json
+  backgrounds:
+    - assets/backgrounds/mountain.background.json
+  overlays:
+    - assets/overlays/hud.overlay.json
+    - assets/overlays/title.overlay.json
+  stamps:
+    - assets/stamps/cloud.stamp.json
+    - assets/stamps/flag.stamp.json
+    - assets/stamps/hard.stamp.json
+    - assets/stamps/hole.stamp.json
+    - assets/stamps/ice.stamp.json
+    - assets/stamps/rock.stamp.json
+  shapes:
+    - assets/shapes/bird_1.shape.json
+    - assets/shapes/bird_2.shape.json
+    - assets/shapes/chunk.shape.json
+    - assets/shapes/hero_blink.shape.json
+    - assets/shapes/hero_dead.shape.json
+    - assets/shapes/hero_jump.shape.json
+    - assets/shapes/hero_stand.shape.json
+    - assets/shapes/hero_swing1.shape.json
+    - assets/shapes/hero_swing2.shape.json
+    - assets/shapes/hero_walk.shape.json
+    - assets/shapes/item.shape.json
+    - assets/shapes/marmot_1.shape.json
+    - assets/shapes/marmot_2.shape.json
+    - assets/shapes/f62d27e3-1104-423a-a38b-0e5a8b80a1fa.json
+    - assets/shapes/9997fb3d-8a23-4cc7-b2cd-152779a61f56.json
+    - assets/shapes/c120ed82-fa88-404b-9184-67fc641a01ab.json
+    - assets/shapes/icicle_1.shape.json
+    - assets/shapes/icicle_2.shape.json
+    - assets/shapes/icicle_3.shape.json
+    - assets/shapes/icicle_4.shape.json
+  animations:
+    - assets/animations/bird_fly.animation.json
+    - assets/animations/chunk_fall.animation.json
+    - assets/animations/hero_dead.animation.json
+    - assets/animations/hero_idle.animation.json
+    - assets/animations/hero_jump.animation.json
+    - assets/animations/hero_swing.animation.json
+    - assets/animations/hero_walk.animation.json
+    - assets/animations/item_glow.animation.json
+    - assets/animations/marmot_knocked.animation.json
+    - assets/animations/marmot_walk.animation.json
+    - assets/animations/animation%3Aanimation_1.json
+    - assets/animations/icicle_form.animation.json
+    - assets/animations/icicle_hang.animation.json
+    - assets/animations/icicle_jolt.animation.json
+  instruments:
+    - assets/instruments/bass.instrument.json
+    - assets/instruments/flute.instrument.json
+    - assets/instruments/hat.instrument.json
+    - assets/instruments/kick.instrument.json
+    - assets/instruments/snare.instrument.json
+  songs:
+    - assets/songs/miss.song.json
+    - assets/songs/summit.song.json
+    - assets/songs/theme.song.json
+  sounds:
+    - assets/sounds/bonk.sound.json
+    - assets/sounds/break.sound.json
+    - assets/sounds/item.sound.json
+    - assets/sounds/jump.sound.json
+build:
+  outputDirectory: build
+  assembly:
+    sources:
+      - src/main.s
+    linkerConfig: link.cfg
+    outputName: icepeak
+    loadAddress: $1800
+    entrySymbol: game_start
+    includeDirectories:
+      - src
+  assets:
+    folder: ASSETS
+    slots:
+      - {name: map, mia: $14000, size: $2000}
+      - {name: title, mia: $16000, size: $800}
+      - {name: hud, mia: $16800, size: $800}
+      - {name: actors, mia: $17000, size: $800}
+      - {name: music, mia: $17800, size: $1000}
+      - {name: summit, mia: $18800, size: $400}
+      - {name: miss, mia: $18C00, size: $400}
+      - {name: sfx_jump, mia: $19000, size: $100}
+      - {name: sfx_break, mia: $19100, size: $100}
+      - {name: sfx_bonk, mia: $19200, size: $100}
+      - {name: sfx_item, mia: $19300, size: $100}
+    include:
+      - {kind: paletteConfig, id: palette-config:main, slot: palettes}
+      - {kind: tileset, id: tileset:mountain, slot: chr2}
+      - {kind: tileset, id: tileset:sprites, slot: chr3}
+      - {kind: tileset, id: tileset:ui, slot: chr4}
+      - {kind: background, id: background:mountain, slot: map}
+      - {kind: overlay, id: overlay:title, slot: title}
+      - {kind: overlay, id: overlay:hud, slot: hud}
+      - {kind: sprites, id: tileset:sprites, slot: actors}
+      - {kind: song, id: song:theme, slot: music}
+      - {kind: song, id: song:summit, slot: summit}
+      - {kind: song, id: song:miss, slot: miss}
+      - {kind: sound, id: sound:jump, slot: sfx_jump}
+      - {kind: sound, id: sound:break, slot: sfx_break}
+      - {kind: sound, id: sound:bonk, slot: sfx_bonk}
+      - {kind: sound, id: sound:item, slot: sfx_item}

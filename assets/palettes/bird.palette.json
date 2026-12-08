@@ -1,0 +1,16 @@
+{
+  "format": "clementina-palette",
+  "version": 1,
+  "id": "palette:bird",
+  "name": "Bird",
+  "colors": [
+    0,
+    4227,
+    57799,
+    64614,
+    65160,
+    65535,
+    32963,
+    64916
+  ]
+}

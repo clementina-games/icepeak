@@ -1,0 +1,22 @@
+{
+  "format": "clementina-shape",
+  "version": 1,
+  "id": "shape:drawn-4425d0de-ce12-4611-9b10-1eb0892cff7b-1",
+  "name": "icicle_1",
+  "tilesetId": "tileset:sprites",
+  "sprites": [
+    {
+      "tile": 1,
+      "x": -4,
+      "y": 0,
+      "paletteBank": 12,
+      "flipX": false,
+      "flipY": false
+    }
+  ],
+  "canvasPixelWidth": 8,
+  "canvasPixelHeight": 16,
+  "originAnchor": "custom",
+  "originX": 4,
+  "originY": 0
+}

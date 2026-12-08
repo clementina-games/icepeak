@@ -1,0 +1,38 @@
+{
+  "format": "clementina-shape",
+  "version": 1,
+  "id": "f62d27e3-1104-423a-a38b-0e5a8b80a1fa",
+  "name": "flag_1",
+  "tilesetId": "tileset:mountain",
+  "sprites": [
+    {
+      "tile": 5,
+      "x": 0,
+      "y": 0,
+      "paletteBank": 4,
+      "flipX": false,
+      "flipY": false
+    },
+    {
+      "tile": 6,
+      "x": 8,
+      "y": 0,
+      "paletteBank": 4,
+      "flipX": false,
+      "flipY": false
+    },
+    {
+      "tile": 64,
+      "x": 0,
+      "y": 8,
+      "paletteBank": 4,
+      "flipX": false,
+      "flipY": false
+    }
+  ],
+  "canvasPixelWidth": 16,
+  "canvasPixelHeight": 16,
+  "originAnchor": "top-left",
+  "originX": 0,
+  "originY": 0
+}

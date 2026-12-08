@@ -1,0 +1,29 @@
+{
+  "format": "clementina-stamp",
+  "version": 1,
+  "id": "stamp:rock",
+  "name": "rock",
+  "width": 1,
+  "height": 1,
+  "tilesetId": "tileset:mountain",
+  "altTilesetId": "tileset:mountain",
+  "cells": [
+    {
+      "tile": 32,
+      "paletteBank": 3,
+      "flipX": false,
+      "flipY": false,
+      "priority": false,
+      "chrAlt": false
+    }
+  ],
+  "boxes": [
+    {
+      "x": 0,
+      "y": 0,
+      "width": 8,
+      "height": 8,
+      "type": "solid"
+    }
+  ]
+}

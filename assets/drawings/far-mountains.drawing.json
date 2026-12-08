@@ -1,0 +1,31 @@
+{
+  "format": "clementina-studio-drawing",
+  "version": 1,
+  "id": "drawing-far-mountains",
+  "name": "far-mountains",
+  "width": 24,
+  "height": 8,
+  "gridX": 0,
+  "gridY": 0,
+  "tileset": "tileset:mountain",
+  "frames": [
+    {
+      "name": "far mountains",
+      "rows": [
+        "000000000000000b0b0b0b0b0b0b0b0b0b00000000000000",
+        "0000000000000b0b0b0b0b0b0b0b0b0b0b0b000000000000",
+        "00000000000b0b0b0b0b0b0b0b0b0b0b0b0b0b0000000000",
+        "000000000b0b0b0b0b0b0b0b0b0b0b0b0b0b0b0b00000000",
+        "0000000b0b0b0b0b0b0b0b0b0b0b0b0b0b0b0b0b0b000000",
+        "00000b0b0b0b0b0b0b0b0b0b0b0b0b0b0b0b0b0b0b0b0000",
+        "000b0b0b0b0b0b0b0b0b0b0b0b0b0b0b0b0b0b0b0b0b0b00",
+        "0b0b0b0b0b0b0b0b0b0b0b0b0b0b0b0b0b0b0b0b0b0b0b0b"
+      ],
+      "tiles": [
+        "0,0:4",
+        "8,0:3",
+        "16,0:5"
+      ]
+    }
+  ]
+}

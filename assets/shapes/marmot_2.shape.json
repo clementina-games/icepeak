@@ -1,0 +1,55 @@
+{
+  "format": "clementina-shape",
+  "version": 1,
+  "id": "shape:marmot_2",
+  "name": "marmot_2",
+  "tilesetId": "tileset:sprites",
+  "sprites": [
+    {
+      "tile": 34,
+      "x": -8,
+      "y": -16,
+      "paletteBank": 9,
+      "flipX": false,
+      "flipY": false
+    },
+    {
+      "tile": 35,
+      "x": 0,
+      "y": -16,
+      "paletteBank": 9,
+      "flipX": false,
+      "flipY": false
+    },
+    {
+      "tile": 50,
+      "x": -8,
+      "y": -8,
+      "paletteBank": 9,
+      "flipX": false,
+      "flipY": false
+    },
+    {
+      "tile": 51,
+      "x": 0,
+      "y": -8,
+      "paletteBank": 9,
+      "flipX": false,
+      "flipY": false
+    }
+  ],
+  "hitboxes": [
+    {
+      "x": -6,
+      "y": -11,
+      "width": 12,
+      "height": 11,
+      "type": "enemy"
+    }
+  ],
+  "canvasPixelWidth": 32,
+  "canvasPixelHeight": 32,
+  "originAnchor": "bottom-center",
+  "originX": 16,
+  "originY": 32
+}
